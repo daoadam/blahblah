@@ -1,0 +1,178 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-6);
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.searchBar {
+    background: var(--bg-secondary);
+    border: 1px solid var(--border-subtle);
+    border-radius: 6px;
+    padding: 8px 12px;
+    color: var(--text-primary);
+    width: 300px;
+    font-size: 0.9rem;
+}
+
+.searchBar:focus {
+    outline: none;
+    border-color: var(--accent-secondary);
+}
+
+/* Templates Section */
+.sectionTitle {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    color: var(--text-secondary);
+    font-weight: 600;
+    margin-bottom: var(--spacing-3);
+    letter-spacing: 0.05em;
+}
+
+.templatesGrid {
+    display: flex;
+    gap: var(--spacing-4);
+    overflow-x: auto;
+    padding-bottom: var(--spacing-2);
+}
+
+.templateCard {
+    min-width: 240px;
+    max-width: 240px;
+    height: 140px;
+    background: var(--bg-surface);
+    border: 1px solid var(--border-subtle);
+    border-radius: 8px;
+    padding: var(--spacing-4);
+    display: flex;
+    flex-direction: column;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.templateCard:hover {
+    border-color: var(--accent-secondary);
+    transform: translateY(-2px);
+}
+
+.templateIcon {
+    width: 32px;
+    height: 32px;
+    background: var(--bg-secondary);
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--accent-secondary);
+    margin-bottom: var(--spacing-3);
+}
+
+/* Workflows Table */
+.workflowTable {
+    background: var(--bg-surface);
+    border: 1px solid var(--border-subtle);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.tableHeader {
+    display: grid;
+    grid-template-columns: 50px 3fr 2fr 2fr 1fr 100px;
+    padding: var(--spacing-3) var(--spacing-4);
+    background: var(--bg-secondary);
+    border-bottom: 1px solid var(--border-subtle);
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    color: var(--text-secondary);
+    font-weight: 600;
+}
+
+.tableRow {
+    display: grid;
+    grid-template-columns: 50px 3fr 2fr 2fr 1fr 100px;
+    padding: var(--spacing-3) var(--spacing-4);
+    border-bottom: 1px solid var(--border-subtle);
+    align-items: center;
+    font-size: 0.9rem;
+    transition: background 0.1s;
+    cursor: pointer;
+}
+
+.tableRow:last-child {
+    border-bottom: none;
+}
+
+.tableRow:hover {
+    background: var(--bg-secondary);
+}
+
+/* Cells */
+.iconCell {
+    display: flex;
+    align-items: center;
+    color: var(--text-tertiary);
+}
+
+.titleCell {
+    font-weight: 500;
+    color: var(--text-primary);
+}
+
+.metaCell {
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.tagCell {
+    display: flex;
+    gap: 4px;
+}
+
+.tag {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid var(--border-subtle);
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-size: 0.7rem;
+    color: var(--text-secondary);
+}
+
+.actionsCell {
+    display: flex;
+    justify-content: flex-end;
+    opacity: 0;
+    transition: opacity 0.2s;
+}
+
+.tableRow:hover .actionsCell {
+    opacity: 1;
+}
+
+/* Status Indicator */
+.statusDot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+}
+
+.statusSuccess {
+    background-color: var(--status-success);
+    box-shadow: 0 0 6px rgba(16, 185, 129, 0.3);
+}
+
+.statusFailed {
+    background-color: var(--status-error);
+}
+
+.statusNeutral {
+    background-color: var(--text-tertiary);
+}

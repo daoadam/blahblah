@@ -1,0 +1,175 @@
+/* Button */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--spacing-2);
+    height: 40px;
+    padding: 0 16px;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    border: 1px solid transparent;
+}
+
+.btnSm {
+    height: 32px;
+    padding: 0 12px;
+    font-size: 0.8rem;
+}
+
+.btnPrimary {
+    background-color: var(--accent-primary);
+    color: var(--bg-primary);
+}
+
+.btnPrimary:hover {
+    opacity: 0.9;
+    transform: translateY(-1px);
+}
+
+.btnSecondary {
+    background-color: var(--bg-surface);
+    color: var(--text-primary);
+    border-color: var(--border-subtle);
+}
+
+.btnSecondary:hover {
+    border-color: var(--text-secondary);
+}
+
+.btnGhost {
+    background-color: transparent;
+    color: var(--text-secondary);
+}
+
+.btnGhost:hover {
+    color: var(--text-primary);
+    background-color: rgba(255, 255, 255, 0.05);
+}
+
+.btnDestructive {
+    background-color: rgba(239, 68, 68, 0.1);
+    color: var(--status-error);
+    border-color: rgba(239, 68, 68, 0.2);
+}
+
+.btnDestructive:hover {
+    background-color: rgba(239, 68, 68, 0.2);
+}
+
+/* Card */
+.card {
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-subtle);
+    border-radius: 8px;
+    transition: border-color 0.2s;
+    overflow: hidden;
+}
+
+.card:hover {
+    border-color: #333;
+}
+
+/* Input */
+.inputWrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.label {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--text-secondary);
+    font-weight: 600;
+}
+
+.input {
+    background-color: var(--bg-secondary);
+    border: 1px solid var(--border-subtle);
+    color: var(--text-primary);
+    height: 40px;
+    border-radius: 6px;
+    padding: 0 12px;
+    width: 100%;
+    font-family: inherit;
+    transition: border 0.2s;
+}
+
+.input:focus {
+    outline: none;
+    border-color: var(--accent-primary);
+}
+
+/* Status Badge */
+.badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 2px 8px;
+    border-radius: 99px;
+    font-size: 0.75rem;
+    font-weight: 500;
+    text-transform: capitalize;
+}
+
+.badgeSuccess {
+    background: rgba(16, 185, 129, 0.1);
+    color: var(--status-success);
+}
+
+.badgeError {
+    background: rgba(239, 68, 68, 0.1);
+    color: var(--status-error);
+}
+
+.badgeRunning {
+    background: rgba(59, 130, 246, 0.1);
+    color: var(--status-running);
+}
+
+.badgeDraft {
+    background: rgba(255, 255, 255, 0.1);
+    color: var(--text-secondary);
+}
+
+/* Modal */
+.modalOverlay {
+    position: fixed;
+    inset: 0;
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* Glassmorphism allowed here per spec */
+    background: rgba(5, 5, 5, 0.7);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    animation: fadeIn 0.2s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+.modalContent {
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-subtle);
+    border-radius: 12px;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.5);
+    width: 100%;
+    max-width: 600px;
+    max-height: 90vh;
+    overflow-y: auto;
+    position: relative;
+    /* IMPORTANT: Opaque panel as per spec adjustment */
+}

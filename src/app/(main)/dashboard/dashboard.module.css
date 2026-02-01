@@ -1,0 +1,149 @@
+.dashboardGrid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: auto 1fr;
+    gap: var(--spacing-6);
+    height: 100%;
+}
+
+.header {
+    grid-column: 1 / -1;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: var(--spacing-4);
+    border-bottom: 1px solid var(--border-subtle);
+    padding-bottom: var(--spacing-4);
+}
+
+.greeting {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+.date {
+    font-family: var(--font-mono);
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+}
+
+/* Connection Health Widget */
+.healthWidget {
+    grid-column: 1 / 2;
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-4);
+    padding: var(--spacing-6);
+}
+
+.healthRow {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: var(--spacing-2) 0;
+    border-bottom: 1px solid var(--border-subtle);
+}
+
+.healthRow:last-child {
+    border-bottom: none;
+}
+
+.statusDot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: var(--status-success);
+    box-shadow: 0 0 8px rgba(16, 185, 129, 0.4);
+}
+
+.statusDot.warn {
+    background-color: var(--status-warning);
+    box-shadow: none;
+}
+
+/* Quick Actions Widget */
+.actionsWidget {
+    grid-column: 2 / 4;
+    display: flex;
+    gap: var(--spacing-4);
+    padding: var(--spacing-6);
+    align-items: center;
+}
+
+.actionBtn {
+    flex: 1;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: var(--spacing-2);
+    background: var(--bg-secondary);
+    border: 1px solid var(--border-subtle);
+    border-radius: 8px;
+    transition: all 0.2s;
+    cursor: pointer;
+    min-height: 100px;
+}
+
+.actionBtn:hover {
+    background: var(--bg-surface);
+    border-color: var(--accent-secondary);
+    color: var(--accent-secondary);
+}
+
+/* Activity Feed (Full Ref) */
+.activityWidget {
+    grid-column: 1 / -1;
+    display: flex;
+    flex-direction: column;
+    padding: var(--spacing-6);
+    min-height: 300px;
+}
+
+.tableHeader {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    padding: var(--spacing-2) var(--spacing-4);
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    color: var(--text-secondary);
+    border-bottom: 1px solid var(--border-subtle);
+    margin-bottom: var(--spacing-2);
+}
+
+.tableRow {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    padding: var(--spacing-3) var(--spacing-4);
+    border-radius: 6px;
+    align-items: center;
+    font-size: 0.9rem;
+    transition: background 0.1s;
+}
+
+.tableRow:hover {
+    background: var(--bg-secondary);
+}
+
+.statusPill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.8rem;
+}
+
+.dotSuccess {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--status-success);
+}
+
+.dotFailed {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--status-error);
+}

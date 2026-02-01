@@ -1,0 +1,142 @@
+/* Wizard Layout */
+.wizardContainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-image: radial-gradient(var(--border-subtle) 1px, transparent 0);
+    background-size: 40px 40px;
+}
+
+/* Stepper */
+.stepper {
+    display: flex;
+    justify-content: space-between;
+    padding: var(--spacing-6) var(--spacing-8);
+    border-bottom: 1px solid var(--border-subtle);
+    background: var(--bg-surface);
+}
+
+.stepIndicator {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-2);
+    font-size: 0.8rem;
+    color: var(--text-tertiary);
+    font-weight: 500;
+}
+
+.stepActive {
+    color: var(--accent-secondary);
+}
+
+.stepDot {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background: var(--bg-secondary);
+    border: 1px solid var(--border-subtle);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.75rem;
+}
+
+.stepActive .stepDot {
+    background: var(--accent-secondary);
+    color: white;
+    border-color: var(--accent-secondary);
+}
+
+/* Content Area */
+.stepContent {
+    padding: var(--spacing-8);
+    min-height: 300px;
+    display: flex;
+    flex-direction: column;
+}
+
+.stepHeader {
+    text-align: center;
+    margin-bottom: var(--spacing-6);
+}
+
+.stepTitle {
+    font-size: 1.5rem;
+    margin-bottom: var(--spacing-2);
+}
+
+.stepDesc {
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+}
+
+/* Connections Grid */
+.connectionGrid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--spacing-4);
+}
+
+.connectionCard {
+    padding: var(--spacing-6);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--spacing-4);
+    text-align: center;
+    border: 1px solid var(--border-subtle);
+    background: var(--bg-secondary);
+}
+
+.connectionCardActive {
+    border-color: var(--status-success);
+    background: rgba(16, 185, 129, 0.05);
+}
+
+/* Workflow Selection */
+.workflowList {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-3);
+}
+
+.workflowOption {
+    padding: var(--spacing-4);
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-4);
+    cursor: pointer;
+    border: 1px solid var(--border-subtle);
+    background: var(--bg-secondary);
+    transition: all 0.2s;
+}
+
+.workflowOption:hover {
+    border-color: var(--accent-primary);
+}
+
+.workflowOptionSelected {
+    border-color: var(--accent-secondary);
+    background: rgba(59, 130, 246, 0.05);
+}
+
+/* Loading */
+.loader {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 300px;
+    gap: var(--spacing-4);
+    color: var(--text-secondary);
+    font-family: var(--font-mono);
+}
+
+.footer {
+    padding: var(--spacing-6);
+    display: flex;
+    justify-content: flex-end;
+    border-top: 1px solid var(--border-subtle);
+    background: var(--bg-surface);
+}

@@ -1,0 +1,125 @@
+/* Sidebar.module.css - Matching the uploaded mockup */
+
+.sidebar {
+    width: 260px;
+    /* Wider per image */
+    height: 100vh;
+    background-color: #050505;
+    /* Deep black/grey */
+    border-right: 1px solid #1a1a1a;
+    display: flex;
+    flex-direction: column;
+    padding: 24px 16px;
+    z-index: 50;
+    position: fixed;
+    left: 0;
+    top: 0;
+    font-family: var(--font-sans);
+}
+
+.logoArea {
+    padding: 0 12px;
+    margin-bottom: 32px;
+    font-size: 20px;
+    font-weight: 700;
+    color: #3B82F6;
+    /* Blue brand */
+    letter-spacing: -0.02em;
+}
+
+.nav {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    /* Tight stacking */
+    margin-bottom: 32px;
+}
+
+.navItem {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 12px;
+    border-radius: 8px;
+    /* Rounded pill shape */
+    color: #a1a1aa;
+    /* Light grey text */
+    font-size: 14px;
+    font-weight: 500;
+    transition: all 0.2s;
+    text-decoration: none;
+    border: none;
+}
+
+.navItem:hover {
+    background-color: #1a1a1a;
+    color: #fff;
+}
+
+.navItem.active {
+    background-color: #1f1f1f;
+    /* Selected state background */
+    color: #fff;
+}
+
+/* Toolbox Section in Sidebar */
+.toolboxHeader {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    color: #52525b;
+    /* Dark grey label */
+    text-transform: uppercase;
+    margin-bottom: 12px;
+    padding: 0 12px;
+}
+
+.toolboxGroup {
+    margin-bottom: 8px;
+}
+
+.toolboxGroupTitle {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 8px 12px;
+    color: #d4d4d8;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.toolboxGroupTitle:hover {
+    color: #fff;
+}
+
+.toolboxList {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.toolboxItem {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 6px 12px 6px 36px;
+    /* Indented */
+    color: #a1a1aa;
+    font-size: 13px;
+    cursor: grab;
+    transition: color 0.2s;
+}
+
+.toolboxItem:hover {
+    color: #fff;
+}
+
+.profileArea {
+    margin-top: auto;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px;
+    border-top: 1px solid #1a1a1a;
+}
